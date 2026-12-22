@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHARAT DIGITAL NETWORK</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#172033}
+header{background:#123b70;color:white;padding:22px 15px;text-align:center}
+header h1{font-size:23px;margin:0}
+header p{margin:8px 0 0}
+nav{background:#09294f;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.container{max-width:900px;margin:auto;padding:15px}
+.hero{background:white;padding:25px 15px;text-align:center;border-radius:12px;margin-top:15px}
+.hero h2{color:#123b70}
+button{background:#087b48;color:white;border:0;padding:12px 18px;border-radius:7px;margin:5px;cursor:pointer}
+.section{background:white;margin-top:15px;padding:18px;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.card{background:#edf3fa;padding:17px;text-align:center;border-radius:10px}
+.card h3{font-size:17px}
+input,select{width:100%;padding:12px;margin:7px 0;border:1px solid #bbb;border-radius:7px}
+footer{background:#09294f;color:white;text-align:center;padding:20px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>BHARAT DIGITAL NETWORK</h1>
+<p>भारत का डिजिटल व्यापार एवं डिलीवरी नेटवर्क</p>
+</header>
+
+<nav>
+<a href="#home">होम</a>
+<a href="#services">सेवाएँ</a>
+<a href="#login">लॉगिन</a>
+<a href="#about">हमारे बारे में</a>
+</nav>
+
+<div class="container">
+
+<section class="hero" id="home">
+<h2>आपका अपना डिजिटल बाजार</h2>
+<p>एक ही प्लेटफॉर्म पर अनेक दुकानें और सुविधाएँ।</p>
+<button onclick="document.getElementById('services').scrollIntoView()">शुरू करें</button>
+</section>
+
+<section class="section" id="services">
+<h2>हमारी सेवाएँ</h2>
+<div class="grid">
+<div class="card">
+<h3>🛒 ग्राहक</h3>
+<p>सामान देखें और ऑर्डर करें।</p>
+</div>
+<div class="card">
+<h3>🏪 दुकानदार</h3>
+<p>अपनी दुकान और सामान प्रबंधित करें।</p>
+</div>
+<div class="card">
+<h3>🛵 डिलीवरी पार्टनर</h3>
+<p>डिलीवरी कार्य प्रबंधित करें।</p>
+</div>
+<div class="card">
+<h3>👑 Owner Admin</h3>
+<p>पूरे नेटवर्क का नियंत्रण।</p>
+</div>
+<div class="card">
+<h3>🤖 BHARAT AI MANAGER</h3>
+<p>सिस्टम की निगरानी और रिपोर्ट।</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="login">
+<h2>पोर्टल चुनें</h2>
+<select id="role">
+<option value="">अपनी भूमिका चुनें</option>
+<option>ग्राहक</option>
+<option>दुकानदार</option>
+<option>डिलीवरी पार्टनर</option>
+<option>Owner Admin</option>
+<option>BHARAT AI MANAGER</option>
+</select>
+<input type="tel" id="mobile" placeholder="मोबाइल नंबर">
+<button onclick="login()">आगे बढ़ें</button>
+<p id="message"></p>
+</section>
+
+<section class="section" id="about">
+<h2>हमारा उद्देश्य</h2>
+<p>BHARAT DIGITAL NETWORK का उद्देश्य भारत में दुकानदारों, ग्राहकों और डिलीवरी पार्टनर्स को एक डिजिटल नेटवर्क से जोड़ना है।</p>
+<p>शुरुआती क्षेत्र: विदिशा, मध्य प्रदेश</p>
+<p>लक्ष्य: पूरा भारत 🇮🇳</p>
+</section>
+
+</div>
+
+<footer>
+<h3>BHARAT DIGITAL NETWORK</h3>
+<p>Powered by BHARAT AI MANAGER</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+function login(){
+let role=document.getElementById("role").value;
+let mobile=document.getElementById("mobile").value;
+let message=document.getElementById("message");
+
+if(!role || !/^[0-9]{10}$/.test(mobile)){
+message.innerText="कृपया सही भूमिका और 10 अंकों का मोबाइल नंबर भरें।";
+return;
+}
+message.innerText="यह शुरुआती डेमो है। वास्तविक OTP लॉगिन अभी जोड़ना बाकी है।";
+}
+</script>
+
+</body>
+</html>
+
